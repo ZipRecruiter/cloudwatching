@@ -32,7 +32,7 @@ func initDependencies(ctx context.Context, config configuration) (*cloudwatch.Cl
 		return nil, err
 	}
 
-	// XXX recieve config as argument
+	// XXX receive config as argument
 	// awssession.ApplyUserAgent(sess, fmt.Sprintf("ZipRecruiter (monitoring/cloudwatch; %s; security@ziprecruiter.com)", Version))
 
 	if config.Debug {
