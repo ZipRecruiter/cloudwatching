@@ -53,7 +53,7 @@ func getMetricData(ctx context.Context, cw cloudwatch.GetMetricDataAPIClient, st
 		}
 		if len(gmdo.Messages) != 0 {
 			for _, m := range gmdo.Messages {
-				log.Print("Got messages from cloudwatcn.GetMetricData", "code", *m.Code, "value", *m.Value)
+				log.Print("Got messages from cloudwatch.GetMetricData", "code", *m.Code, "value", *m.Value)
 				cloudwatchGetMetricDataMessagesCounter.With(prometheus.Labels{"code": *m.Code}).Inc()
 			}
 		}

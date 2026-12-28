@@ -27,7 +27,7 @@ func cloudWatchToPrometheusNameV1(in string) string {
 	words := make([]string, 0)
 
 	// CloudWatch metrics follow a "SequenceOfPascalCaseWords" naming scheme, for the most part - so
-	// first split up the input string by non-alphanumeric characters first…
+	// first split up the input string by non-alphanumeric characters…
 	for _, chunk := range nonAlphaCharsRE.Split(in, -1) {
 		// …and then detect Pascal-case-y words.
 		for _, captures := range pascalCaseWordsRE.FindAllStringSubmatch(chunk, -1) {

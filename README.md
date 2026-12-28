@@ -76,7 +76,7 @@ And run:
 MC_CONFIG=~/mc.json cloudwatching
 ```
 
-You should be able to see the metrics at `locahost:8080`.
+You should be able to see the metrics at `localhost:8080`.
 
 ## Description
 
