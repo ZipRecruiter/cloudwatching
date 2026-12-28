@@ -132,7 +132,7 @@ func (e *ExportConfig) Validate() error {
 		return errors.New("Invalid NameDerivationVersion (must be 0 or 1)")
 	}
 
-	// these to cheaply compare to other list at runtime
+	// these to cheaply compare to other lists at runtime
 	sort.Strings(e.Dimensions)
 
 	for k := range e.DimensionsMatch {
